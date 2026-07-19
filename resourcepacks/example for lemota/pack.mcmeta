@@ -1,0 +1,13 @@
+{ 
+  "pack": {
+    "pack_format": 75,
+    "description": "transUI make minecraft ui more comfortbal for your eyes."
+  },
+  "language": {
+    "LANG_COUNTRY": {
+      "name": "transUI",
+      "region": "iraq/EUP",
+      "bidirectional": false
+    }
+  }
+}

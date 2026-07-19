@@ -1,0 +1,2 @@
+execute at TheobaldTheBot as @p[name=!TheobaldTheBot] at @s run player @p[name=TheobaldTheBot,gamemode=!creative] look upon @s eyes
+execute at TheobaldTheBot as @p[name=!TheobaldTheBot] at @s run player @p[name=TheobaldTheBot,gamemode=creative] look upon @s eyes

@@ -1,0 +1,17 @@
+//waypoints config options
+usingMultiworldDetection:false
+ignoreServerLevelId:false
+defaultMultiworldId:mw0,4,0
+teleportationEnabled:true
+usingDefaultTeleportCommand:true
+sortType:NONE
+sortReversed:false
+
+//other config options
+ignoreHeightmaps:false
+
+//dimension types (DO NOT EDIT)
+dimensionType:minecraft$the_nether:minecraft$the_nether
+dimensionType:minecraft$spawn:minecraft$overworld
+dimensionType:minecraft$overworld:minecraft$overworld
+//server waypoints

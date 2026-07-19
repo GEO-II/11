@@ -1,0 +1,47 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:cobweb": 64,
+      "minecraft:cooked_beef": 64,
+      "minecraft:elytra": 4
+    },
+    "minecraft:used": {
+      "minecraft:golden_apple": 3,
+      "minecraft:elytra": 962,
+      "minecraft:wind_charge": 534,
+      "minecraft:netherite_chestplate": 962,
+      "minecraft:netherite_sword": 333,
+      "minecraft:snowball": 49,
+      "minecraft:netherite_axe": 2,
+      "minecraft:ender_pearl": 19,
+      "minecraft:netherite_spear": 2,
+      "minecraft:mace": 1027,
+      "minecraft:firework_rocket": 397
+    },
+    "minecraft:dropped": {
+      "minecraft:cobweb": 64,
+      "minecraft:elytra": 3,
+      "minecraft:cooked_beef": 64,
+      "minecraft:firework_rocket": 128
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 62570,
+      "minecraft:time_since_rest": 89107,
+      "minecraft:walk_one_cm": 278624,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_dealt": 0,
+      "minecraft:play_time": 89107,
+      "minecraft:jump": 695,
+      "minecraft:time_since_death": 89107,
+      "minecraft:aviate_one_cm": 2164528,
+      "minecraft:drop": 70,
+      "minecraft:sprint_one_cm": 93983,
+      "minecraft:fall_one_cm": 857674,
+      "minecraft:total_world_time": 90431,
+      "minecraft:fly_one_cm": 262214,
+      "minecraft:walk_on_water_one_cm": 21,
+      "minecraft:sneak_time": 8
+    }
+  },
+  "DataVersion": 4671
+}

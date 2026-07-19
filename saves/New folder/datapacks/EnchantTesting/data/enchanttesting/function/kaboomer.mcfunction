@@ -1,0 +1,1 @@
+summon minecraft:tnt_minecart ~ ~ ~ {TNTFuse:2}

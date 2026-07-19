@@ -1,0 +1,2 @@
+execute if block 8 20 8 lever[powered=false] as @n[name=filler] run function practicebot:hole/fill
+execute if block 8 20 8 lever[powered=true] as @n[name=filler] run function practicebot:hole/bighole/fill

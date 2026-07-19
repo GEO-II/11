@@ -1,0 +1,2 @@
+execute if score @s layer matches 205.. at @s run fill ~-399 ~ ~-399 ~199 ~ ~199 minecraft:air
+execute if score TheobaldTheBot holemat matches 6 if score @s layer matches 1..204 at @s run fill ~-399 ~ ~-399 ~199 ~ ~199 minecraft:end_stone

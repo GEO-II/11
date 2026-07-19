@@ -1,0 +1,1 @@
+execute as TheobaldTheBot at @s run damage @p[name=!TheobaldTheBot] 0.1 minecraft:player_attack by TheobaldTheBot

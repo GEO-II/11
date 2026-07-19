@@ -1,0 +1,2 @@
+execute as TheobaldTheBot if score @s[tag=strafe] direction matches 0 run player TheobaldTheBot move left
+execute as TheobaldTheBot if score @s[tag=strafe] direction matches 1 run player TheobaldTheBot move right

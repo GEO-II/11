@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:golden_apple": 1,
+      "minecraft:elytra": 2662,
+      "minecraft:experience_bottle": 47,
+      "minecraft:wind_charge": 1964,
+      "minecraft:splash_potion": 27,
+      "minecraft:netherite_chestplate": 2651,
+      "minecraft:netherite_sword": 1495,
+      "minecraft:egg": 3,
+      "minecraft:netherite_axe": 15,
+      "minecraft:ender_pearl": 47,
+      "minecraft:mace": 3017,
+      "minecraft:firework_rocket": 3113
+    },
+    "minecraft:dropped": {
+      "minecraft:totem_of_undying": 99,
+      "minecraft:end_crystal": 1,
+      "minecraft:cobweb": 64,
+      "minecraft:mace": 1,
+      "minecraft:splash_potion": 647,
+      "minecraft:wooden_sword": 1,
+      "minecraft:netherite_sword": 1,
+      "minecraft:elytra": 1,
+      "minecraft:cooked_beef": 64,
+      "minecraft:wind_charge": 194,
+      "minecraft:ender_pearl": 2,
+      "minecraft:firework_rocket": 5443
+    },
+    "minecraft:picked_up": {
+      "minecraft:wind_charge": 1,
+      "minecraft:ender_pearl": 2,
+      "minecraft:wooden_sword": 1,
+      "minecraft:mace": 1,
+      "minecraft:firework_rocket": 1731,
+      "minecraft:end_crystal": 1,
+      "minecraft:elytra": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 445904,
+      "minecraft:time_since_rest": 254656,
+      "minecraft:walk_one_cm": 963081,
+      "minecraft:leave_game": 13,
+      "minecraft:mob_kills": 28,
+      "minecraft:damage_taken": 6000,
+      "minecraft:interact_with_lectern": 2,
+      "minecraft:play_time": 365884,
+      "minecraft:damage_dealt": 141124,
+      "minecraft:jump": 2237,
+      "minecraft:time_since_death": 254655,
+      "minecraft:aviate_one_cm": 9559270,
+      "minecraft:drop": 108,
+      "minecraft:sprint_one_cm": 340421,
+      "minecraft:open_chest": 3,
+      "minecraft:fall_one_cm": 5107266,
+      "minecraft:total_world_time": 417111,
+      "minecraft:fly_one_cm": 828707,
+      "minecraft:walk_on_water_one_cm": 322,
+      "minecraft:crouch_one_cm": 494,
+      "minecraft:sneak_time": 115,
+      "minecraft:deaths": 2,
+      "minecraft:player_kills": 1,
+      "minecraft:damage_dealt_resisted": 4
+    },
+    "minecraft:killed": {
+      "minecraft:iron_golem": 28
+    }
+  },
+  "DataVersion": 4671
+}

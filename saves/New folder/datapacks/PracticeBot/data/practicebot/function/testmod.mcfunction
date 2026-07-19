@@ -1,0 +1,1 @@
+execute store result score @a[name=!TheobaldTheBot] modloaded run herobot

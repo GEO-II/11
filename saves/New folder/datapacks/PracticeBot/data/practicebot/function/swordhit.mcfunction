@@ -1,0 +1,5 @@
+execute if score TheobaldTheBot hitcd matches ..-1 if score TheobaldTheBot difficulty matches 1 at TheobaldTheBot if entity @p[name=!TheobaldTheBot,distance=..1.5,tag=!crit] run function practicebot:hit
+execute if score TheobaldTheBot hitcd matches ..0 if score TheobaldTheBot difficulty matches 2 at TheobaldTheBot if entity @p[name=!TheobaldTheBot,distance=..2.0,tag=!crit] run function practicebot:hit
+execute if score TheobaldTheBot hitcd matches ..0 if score TheobaldTheBot difficulty matches 3 at TheobaldTheBot if entity @p[name=!TheobaldTheBot,distance=..2.5,tag=!crit] run function practicebot:hit
+execute if score TheobaldTheBot hitcd matches ..0 if score TheobaldTheBot difficulty matches 4 at TheobaldTheBot if entity @p[name=!TheobaldTheBot,distance=..2.75,tag=!crit] run function practicebot:hit
+execute if score TheobaldTheBot hitcd matches ..0 if score TheobaldTheBot difficulty matches 5 at TheobaldTheBot if entity @p[name=!TheobaldTheBot,distance=..3,tag=!crit] run function practicebot:hit

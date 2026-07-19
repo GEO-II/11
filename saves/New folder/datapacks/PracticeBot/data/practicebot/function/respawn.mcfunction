@@ -1,0 +1,1 @@
+tp @a[name=!TheobaldTheBot] 8.50 13.00 8.50 0.00 0.00

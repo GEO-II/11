@@ -1,0 +1,86 @@
+{
+  "stats": {
+    "minecraft:dropped": {
+      "minecraft:crossbow": 1
+    },
+    "minecraft:used": {
+      "minecraft:trident": 19,
+      "minecraft:wind_charge": 170,
+      "minecraft:shield": 8129,
+      "minecraft:netherite_sword": 14337,
+      "minecraft:end_crystal": 8,
+      "minecraft:diamond_sword": 32026,
+      "minecraft:netherite_axe": 81,
+      "minecraft:sea_lantern": 3,
+      "minecraft:structure_void": 3,
+      "minecraft:diamond_axe": 75,
+      "minecraft:wooden_sword": 1,
+      "minecraft:totem_of_undying": 21050,
+      "minecraft:ender_pearl": 8208,
+      "minecraft:obsidian": 5
+    },
+    "minecraft:picked_up": {
+      "minecraft:light_blue_shulker_box": 2,
+      "minecraft:dirt": 25,
+      "minecraft:stone_button": 3,
+      "minecraft:cobblestone": 38,
+      "minecraft:rail": 455,
+      "minecraft:netherite_boots": 1,
+      "minecraft:oak_log": 9,
+      "minecraft:sand": 2,
+      "minecraft:shield": 1,
+      "minecraft:splash_potion": 134,
+      "minecraft:netherite_axe": 1,
+      "minecraft:prismarine_crystals": 2,
+      "minecraft:diamond_sword": 1,
+      "minecraft:totem_of_undying": 2,
+      "minecraft:powered_rail": 309,
+      "minecraft:netherite_chestplate": 1,
+      "minecraft:oak_sign": 1,
+      "minecraft:wind_charge": 1,
+      "minecraft:string": 200,
+      "minecraft:glowstone_dust": 4,
+      "minecraft:mace": 1,
+      "minecraft:netherite_leggings": 4,
+      "minecraft:lava_bucket": 1,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:elytra": 1,
+      "minecraft:tnt_minecart": 137,
+      "minecraft:netherite_sword": 2
+    },
+    "minecraft:mined": {
+      "minecraft:fire": 28
+    },
+    "minecraft:killed_by": {
+      "minecraft:player": 37
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 3945342,
+      "minecraft:damage_blocked_by_shield": 810399,
+      "minecraft:time_since_rest": 243359,
+      "minecraft:walk_one_cm": 3008771,
+      "minecraft:leave_game": 1027,
+      "minecraft:damage_taken": 2619474,
+      "minecraft:play_time": 12834413,
+      "minecraft:damage_dealt": 196464,
+      "minecraft:damage_absorbed": 1531711,
+      "minecraft:jump": 32228,
+      "minecraft:time_since_death": 243358,
+      "minecraft:drop": 1,
+      "minecraft:sprint_one_cm": 15735265,
+      "minecraft:open_chest": 2,
+      "minecraft:fall_one_cm": 1447903,
+      "minecraft:total_world_time": 20768902,
+      "minecraft:fly_one_cm": 11725732,
+      "minecraft:walk_on_water_one_cm": 87,
+      "minecraft:crouch_one_cm": 6042,
+      "minecraft:sneak_time": 2019,
+      "minecraft:deaths": 59,
+      "minecraft:player_kills": 398
+    },
+    "minecraft:killed": {
+      "minecraft:player": 368
+    }
+  },
+  "DataVersion": 4671
+}

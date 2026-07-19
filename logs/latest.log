@@ -1,0 +1,379 @@
+[01:02:41] [WebSocketConnectReadThread-2826/WARN]: Connection closed unexpectedly (CloseInfo(code=4003, reason=CLIENT_KEEP_ALIVE_TIMEOUT (69710ms), remote=true, knownReason=null)) after 1h 3m 11.864837600s
+[01:02:41] [Render thread/INFO]: Authenticating to Mojang as GEO_II (205c59fe-a17b-4eef-8665-9a1dde8ea483)
+[01:02:42] [DefaultDispatcher-worker-7/INFO]: Connecting to Essential Connection Manager...
+[01:02:44] [WebSocketConnectReadThread-2842/INFO]: Connected to Essential Connection Manager.
+[01:05:16] [Render thread/INFO]: Stopping JEI
+[01:05:16] [Render thread/INFO]: Stopping JEI
+[01:05:16] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:05:16] [Render thread/INFO]: Stopping JEI GUI
+[01:05:16] [Render thread/INFO]: Sending Runtime Unavailable took 833.1 microseconds
+[01:05:16] [Render thread/INFO]: Connecting to mcamc.xyz, 25565
+[01:05:19] [Server Connector #46/ERROR]: Couldn't connect to server
+io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: mcamc.xyz./162.55.81.20:50261
+	Suppressed: java.util.concurrent.CompletionException: Rethrowing promise failure cause
+		at knot//io.netty.util.concurrent.DefaultPromise.rethrowIfFailed(DefaultPromise.java:686)
+		at knot//io.netty.util.concurrent.DefaultPromise.syncUninterruptibly(DefaultPromise.java:427)
+		at knot//io.netty.channel.DefaultChannelPromise.syncUninterruptibly(DefaultChannelPromise.java:125)
+		at knot//io.netty.channel.DefaultChannelPromise.syncUninterruptibly(DefaultChannelPromise.java:30)
+		at knot//net.minecraft.class_412$1.run(class_412.java:115)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at knot//io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:330)
+	at knot//io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:384)
+	at knot//io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:432)
+	at knot//io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at knot//io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[01:05:23] [Render thread/INFO]: Stopping JEI
+[01:05:23] [Render thread/INFO]: Stopping JEI
+[01:05:23] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:05:23] [Render thread/INFO]: Stopping JEI GUI
+[01:05:23] [Render thread/INFO]: Sending Runtime Unavailable took 708.2 microseconds
+[01:05:23] [Render thread/INFO]: Connecting to mcamc.xyz, 25565
+[01:05:33] [Server Connector #47/ERROR]: Couldn't connect to server
+io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: mcamc.xyz./162.55.81.20:50261
+	Suppressed: java.util.concurrent.CompletionException: Rethrowing promise failure cause
+		at knot//io.netty.util.concurrent.DefaultPromise.rethrowIfFailed(DefaultPromise.java:686)
+		at knot//io.netty.util.concurrent.DefaultPromise.syncUninterruptibly(DefaultPromise.java:427)
+		at knot//io.netty.channel.DefaultChannelPromise.syncUninterruptibly(DefaultChannelPromise.java:125)
+		at knot//io.netty.channel.DefaultChannelPromise.syncUninterruptibly(DefaultChannelPromise.java:30)
+		at knot//net.minecraft.class_412$1.run(class_412.java:115)
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:973)
+	at knot//io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:330)
+	at knot//io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:384)
+	at knot//io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:432)
+	at knot//io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at knot//io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at knot//io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[01:10:43] [Render thread/INFO]: Stopping JEI
+[01:10:43] [Render thread/INFO]: Stopping JEI
+[01:10:43] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:10:43] [Render thread/INFO]: Stopping JEI GUI
+[01:10:43] [Render thread/INFO]: Sending Runtime Unavailable took 1.215 milliseconds
+[01:10:43] [Render thread/INFO]: Connecting to node-de-free-01.tickhosting.com, 52133
+[01:10:44] [Render thread/INFO]: Stopping JEI
+[01:10:44] [Render thread/INFO]: Stopping JEI
+[01:10:44] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:10:44] [Render thread/INFO]: Stopping JEI GUI
+[01:10:44] [Render thread/INFO]: Sending Runtime Unavailable took 996.6 microseconds
+[01:10:44] [Render thread/WARN]: Client disconnected with reason: Transferred to another server
+[01:10:44] [Render thread/INFO]: Stopping JEI
+[01:10:44] [Render thread/INFO]: Stopping JEI
+[01:10:44] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:10:44] [Render thread/INFO]: Stopping JEI GUI
+[01:10:44] [Render thread/INFO]: Sending Runtime Unavailable took 996.9 microseconds
+[01:10:44] [Render thread/INFO]: Connecting to node-fr-01.tickhosting.com, 40027
+[01:10:44] [Netty NIO IO #7/WARN]: A task raised an exception. Task: io.netty.channel.nio.AbstractNioChannel$1@72002394
+java.lang.NullPointerException: Cannot invoke "io.netty.channel.IoRegistration.isValid()" because "registration" is null
+	at knot//io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.removeReadOp(AbstractNioChannel.java:268)
+	at knot//io.netty.channel.nio.AbstractNioChannel.clearReadPending0(AbstractNioChannel.java:223)
+	at knot//io.netty.channel.nio.AbstractNioChannel.access$000(AbstractNioChannel.java:53)
+	at knot//io.netty.channel.nio.AbstractNioChannel$1.run(AbstractNioChannel.java:66)
+	at knot//io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:148)
+	at knot//io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:141)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:535)
+	at knot//io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:201)
+	at knot//io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193)
+	at knot//io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+[01:10:46] [Render thread/INFO]: Minimap required item set to nothing.
+[01:10:46] [Render thread/INFO]: New Xaero hud session initialized!
+[01:10:46] [Render thread/INFO]: Fullscreen map required item set to nothing.
+[01:10:46] [Render thread/INFO]: New world map session initialized!
+[01:10:46] [Render thread/INFO]: Started 2 worker threads
+[01:10:46] [Render thread/INFO]: Using 3 total BufferAllocator caches
+[01:10:46] [Render thread/INFO]: Starting [2] Placement Manager Daemon threads
+[01:10:46] [Render thread/INFO]: [System] [CHAT] GEO_II joined the game
+[01:10:46] [Render thread/INFO]: Loaded 2 advancements
+[01:10:46] [Render thread/WARN]: Server side doesn't have XaeroLib installed! Resetting.
+[01:10:46] [Render thread/INFO]: Stopping worker threads
+[01:10:46] [Render thread/INFO]: Started 2 worker threads
+[01:10:47] [Render thread/INFO]: Minimap updated server level id: 1518976220 for world ResourceKey[minecraft:dimension / minecraft:overworld]
+[01:10:47] [Render thread/INFO]: Resized a dynamic immediate buffer to 160!
+[01:10:48] [Render thread/INFO]: [System] [CHAT] Tried auto registering with password: T6ZePXLp. You may want change it?
+[01:10:48] [Render thread/INFO]: [System] [CHAT] Successfully registered!
+[01:10:48] [Render thread/INFO]: [System] [CHAT] Successful login!
+[01:10:48] [Render thread/INFO]: Resized a dynamic immediate buffer to 320!
+[01:10:48] [Render thread/INFO]: [System] [CHAT] ➤ Welcome GEO_II to Tick MC!
+[01:10:48] [Render thread/INFO]: [System] [CHAT] ◆ Have fun and enjoy your adventure on our server! ◆
+[01:10:49] [Render thread/INFO]: Resized a dynamic immediate buffer to 160!
+[01:10:49] [Render thread/INFO]: Stopping worker threads
+[01:10:49] [Render thread/INFO]: Previous hud session still active. Probably using MenuMobs. Forcing it to end...
+[01:10:49] [Render thread/INFO]: Xaero hud session finalized.
+[01:10:49] [Render thread/INFO]: Minimap required item set to nothing.
+[01:10:49] [Render thread/INFO]: New Xaero hud session initialized!
+[01:10:49] [Render thread/INFO]: Previous world map session still active. Probably using MenuMobs. Forcing it to end...
+[01:10:49] [Render thread/INFO]: Finalizing world map session...
+[01:10:49] [Thread-24/INFO]: World map cleaned normally!
+[01:10:50] [Render thread/INFO]: World map session finalized.
+[01:10:50] [Render thread/INFO]: Fullscreen map required item set to nothing.
+[01:10:50] [Render thread/INFO]: New world map session initialized!
+[01:10:50] [Render thread/INFO]: Started 2 worker threads
+[01:10:50] [Render thread/INFO]: Using 3 total BufferAllocator caches
+[01:10:50] [Render thread/INFO]: Starting [2] Placement Manager Daemon threads
+[01:10:50] [Render thread/WARN]: Ignoring player info update for unknown player 2e334032-92dc-3e46-aa65-616f48ce282d ([UPDATE_DISPLAY_NAME])
+[01:10:50] [Render thread/INFO]: [System] [CHAT] [+] GEO_II
+[01:10:50] [Render thread/INFO]: Loaded 4 advancements
+[01:10:50] [Render thread/INFO]: Minimap updated server level id: -1552551766 for world ResourceKey[minecraft:dimension / minecraft:overworld]
+[01:10:50] [Render thread/WARN]: Server side doesn't have XaeroLib installed! Resetting.
+[01:10:51] [Render thread/INFO]: Resized a dynamic immediate buffer to 160!
+[01:10:51] [Render thread/INFO]: Resized a dynamic immediate buffer to 320!
+[01:11:02] [Render thread/INFO]: [System] [CHAT] You just got Newbie kit!
+[01:11:03] [Render thread/INFO]: Loaded 29 advancements
+[01:11:04] [Render thread/INFO]: Resized a dynamic immediate buffer to 640!
+[01:11:04] [Render thread/INFO]: Resized a dynamic immediate buffer to 1280!
+[01:11:05] [Render thread/INFO]: [System] [CHAT] Your server has expired and needs to be renewed.
+[01:11:05] [Render thread/INFO]: [System] [CHAT] Click here to renew: https://tickhosting.com/renew/11a78eb7?expires=1784500844&signature=6fefd98a3c700f2ea0b243a2cacd90348dfea3b8b5a502bd83cce2a721454c12
+[01:11:05] [Render thread/INFO]: [System] [CHAT] This link expires in 30 minutes.
+[01:11:06] [Render thread/INFO]: [System] [CHAT] Started parkour!
+[01:11:06] [Render thread/INFO]: [System] [CHAT] You are already in parkour!
+[01:11:06] [Render thread/INFO]: [System] [CHAT] You are already in parkour!
+[01:11:07] [Render thread/INFO]: [System] [CHAT] You fell! Your score was 1
+[01:11:07] [Render thread/INFO]: [System] [CHAT] Congrats! You beat your previous score of 0!
+[01:11:40] [Render thread/INFO]: [System] [CHAT] Hey! Sorry, but you can't use that here.
+[01:11:52] [Render thread/ERROR]: A Screen is opening but JEI hasn't started yet because the recipe sync event didn't happen.
+[01:11:52] [Render thread/INFO]: Starting JEI...
+[01:11:52] [Render thread/INFO]: Registering item subtypes...
+[01:11:52] [Render thread/INFO]: Registering item subtypes took 682.2 microseconds
+[01:11:52] [Render thread/INFO]: Registering fluid subtypes...
+[01:11:52] [Render thread/INFO]: Registering fluid subtypes took 515.4 microseconds
+[01:11:52] [Render thread/INFO]: Registering ingredients...
+[01:11:53] [Render thread/INFO]: Registering ingredients: jei:minecraft took 214.1 milliseconds
+[01:11:53] [Render thread/INFO]: Registering ingredients took 215.1 milliseconds
+[01:11:53] [Render thread/INFO]: Registering extra ingredients...
+[01:11:53] [Render thread/INFO]: Registering extra ingredients took 389.2 microseconds
+[01:11:53] [Render thread/INFO]: Registering search ingredient aliases...
+[01:11:53] [Render thread/INFO]: Registering search ingredient aliases took 428.8 microseconds
+[01:11:53] [Render thread/INFO]: Registering Mod Info...
+[01:11:53] [Render thread/INFO]: Registering Mod Info took 518.6 microseconds
+[01:11:53] [Render thread/INFO]: Registering categories...
+[01:11:53] [Render thread/INFO]: Registering categories took 2.534 milliseconds
+[01:11:53] [Render thread/INFO]: Registering vanilla category extensions...
+[01:11:53] [Render thread/INFO]: Registering vanilla category extensions took 393.9 microseconds
+[01:11:53] [Render thread/INFO]: Registering recipe catalysts...
+[01:11:53] [Render thread/INFO]: Registering recipe catalysts took 428.6 microseconds
+[01:11:53] [Render thread/INFO]: Building recipe registry...
+[01:11:53] [Render thread/INFO]: Building recipe registry took 806.3 microseconds
+[01:11:53] [Render thread/INFO]: Registering advanced plugins...
+[01:11:53] [Render thread/INFO]: Registering advanced plugins took 378.8 microseconds
+[01:11:53] [Render thread/INFO]: Registering recipes...
+[01:11:53] [Render thread/INFO]: Registering recipes took 561.3 microseconds
+[01:11:53] [Render thread/INFO]: Registering recipes transfer handlers...
+[01:11:53] [Render thread/INFO]: Registering recipes transfer handlers took 481.2 microseconds
+[01:11:53] [Render thread/INFO]: Building runtime...
+[01:11:53] [Render thread/INFO]: Registering gui handlers...
+[01:11:53] [Render thread/INFO]: Registering gui handlers took 580.3 microseconds
+[01:11:53] [Render thread/INFO]: Registering Runtime...
+[01:11:53] [Render thread/INFO]: Starting JEI GUI
+[01:11:53] [Render thread/INFO]: Building ingredient list...
+[01:11:53] [Render thread/INFO]: Building ingredient list took 26.53 milliseconds
+[01:11:53] [Render thread/INFO]: Building ingredient filter...
+[01:11:53] [Render thread/INFO]: Adding 1861 ingredients
+[01:11:53] [Render thread/INFO]: Added 1861 ingredients
+[01:11:53] [Render thread/INFO]: Building ingredient filter took 365.0 milliseconds
+[01:11:53] [Render thread/ERROR]: Caught an error from mod plugin: class mezz.jei.fabric.plugins.fabric.FabricGuiPlugin jei:fabric_gui
+java.lang.ArrayIndexOutOfBoundsException
+[01:11:53] [Render thread/INFO]: Registering Runtime took 405.8 milliseconds
+[01:11:53] [Render thread/INFO]: Building runtime took 407.4 milliseconds
+[01:11:53] [Render thread/INFO]: Sending Runtime...
+[01:11:53] [Render thread/INFO]: Sending Runtime took 376.5 microseconds
+[01:11:53] [Render thread/INFO]: Starting JEI took 641.9 milliseconds
+[01:11:53] [Render thread/INFO]: [System] [CHAT] JEI is missing recipes. Please install JEI on the server to sync recipes to the client.\nSince Minecraft 1.21.2, recipes are stored on the server and not the client.
+[01:11:53] [Render thread/ERROR]: JEI is missing recipes. Please install JEI on the server to sync recipes to the client.
+Since Minecraft 1.21.2, recipes are stored on the server and not the client.
+[01:11:54] [Render thread/INFO]: Resized a dynamic immediate buffer to 160!
+[01:11:54] [Render thread/INFO]: Resized a dynamic immediate buffer to 320!
+[01:11:54] [Render thread/INFO]: Resized a dynamic immediate buffer to 640!
+[01:11:54] [Render thread/INFO]: Resized a dynamic immediate buffer to 1280!
+[01:12:19] [Render thread/INFO]: [System] [CHAT] Connecting to DeoSMP...
+[01:12:20] [Render thread/INFO]: Xaero hud session finalized.
+[01:12:20] [Render thread/INFO]: Finalizing world map session...
+[01:12:20] [Thread-24/INFO]: World map force-cleaned!
+[01:12:20] [Render thread/INFO]: World map session finalized.
+[01:12:20] [Render thread/INFO]: Stopping JEI
+[01:12:20] [Render thread/INFO]: Stopping JEI
+[01:12:20] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:12:20] [Render thread/INFO]: Stopping JEI GUI
+[01:12:20] [Render thread/INFO]: Sending Runtime Unavailable took 343.7 microseconds
+[01:12:20] [Render thread/INFO]: Stopping worker threads
+[01:12:20] [Render thread/WARN]: Client disconnected with reason: Disconnected
+[01:12:20] [Render thread/INFO]: Stopping JEI
+[01:12:20] [Render thread/INFO]: Stopping JEI
+[01:12:20] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:12:20] [Render thread/INFO]: Stopping JEI GUI
+[01:12:20] [Render thread/INFO]: Sending Runtime Unavailable took 422.1 microseconds
+[01:12:20] [Render thread/INFO]: Connecting to node-de-02.tickhosting.com, 40132
+[01:45:38] [Render thread/ERROR]: Failed to layout markdown
+java.lang.ArrayIndexOutOfBoundsException: Index -2 out of bounds for length 24
+	at java.base/java.util.concurrent.CopyOnWriteArrayList.elementAt(CopyOnWriteArrayList.java:390)
+	at java.base/java.util.concurrent.CopyOnWriteArrayList.get(CopyOnWriteArrayList.java:403)
+	at knot//gg.essential.elementa.utils.ObservableList.get(ObservableList.kt)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:59)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:58)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.UIComponent.getBottom(UIComponent.kt:464)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getLowestPoint(SiblingConstraint.kt:65)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:60)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:58)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getYPositionImpl(PixelConstraint.kt:86)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.layout(EssentialMarkdown.kt:155)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.update(EssentialMarkdown.kt:190)
+	at knot//gg.essential.gui.common.constraints.MarkdownContentWidthConstraint.getWidthImpl(MarkdownContentWidthConstraint.kt:40)
+	at knot//gg.essential.elementa.constraints.WidthConstraint.getWidth(Constraint.kt:110)
+	at knot//gg.essential.gui.common.constraints.MarkdownContentWidthConstraint.getWidth(MarkdownContentWidthConstraint.kt:23)
+	at knot//gg.essential.elementa.UIConstraints.getWidth(UIConstraints.kt:71)
+	at knot//gg.essential.elementa.UIComponent.getWidth(UIComponent.kt:466)
+	at knot//gg.essential.elementa.constraints.ChildBasedMaxSizeConstraint.getWidthImpl(ChildBasedConstraints.kt:49)
+	at knot//gg.essential.elementa.constraints.WidthConstraint.getWidth(Constraint.kt:110)
+	at knot//gg.essential.elementa.constraints.AdditiveConstraint.getWidthImpl(AdditiveConstraint.kt:35)
+	at knot//gg.essential.elementa.constraints.WidthConstraint.getWidth(Constraint.kt:110)
+	at knot//gg.essential.elementa.UIConstraints.getWidth(UIConstraints.kt:71)
+	at knot//gg.essential.elementa.UIComponent.getWidth(UIComponent.kt:466)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getXPositionImpl(PixelConstraint.kt:61)
+	at knot//gg.essential.elementa.constraints.XConstraint.getXPosition(Constraint.kt:83)
+	at knot//gg.essential.elementa.UIConstraints.getX(UIConstraints.kt:55)
+	at knot//gg.essential.elementa.UIComponent.getLeft(UIComponent.kt:458)
+	at knot//gg.essential.elementa.constraints.CenterConstraint.getXPositionImpl(CenterConstraint.kt:21)
+	at knot//gg.essential.elementa.constraints.XConstraint.getXPosition(Constraint.kt:83)
+	at knot//gg.essential.elementa.UIConstraints.getX(UIConstraints.kt:55)
+	at knot//gg.essential.elementa.UIComponent.getLeft(UIComponent.kt:458)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getXPositionImpl(PixelConstraint.kt:67)
+	at knot//gg.essential.elementa.constraints.XConstraint.getXPosition(Constraint.kt:83)
+	at knot//gg.essential.elementa.UIConstraints.getX(UIConstraints.kt:55)
+	at knot//gg.essential.elementa.UIComponent.getLeft(UIComponent.kt:458)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.layout(EssentialMarkdown.kt:154)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.update(EssentialMarkdown.kt:190)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown._init_$lambda$7(EssentialMarkdown.kt:183)
+	at knot//gg.essential.elementa.components.Window.doDraw(Window.kt:116)
+	at knot//gg.essential.elementa.components.Window.draw(Window.kt:72)
+	at knot//gg.essential.elementa.WindowScreen.onDrawScreen(WindowScreen.kt:60)
+	at knot//gg.essential.gui.InternalEssentialGUI.onDrawScreen(InternalEssentialGUI.kt:71)
+	at knot//gg.essential.universal.UScreen.onDrawScreen(UScreen.kt:398)
+	at knot//gg.essential.universal.UScreen$onDrawScreenCompat$1.invoke(UScreen.kt:404)
+	at knot//gg.essential.universal.UScreen$onDrawScreenCompat$1.invoke(UScreen.kt:402)
+	at knot//gg.essential.universal.UMatrixStack$Compat.runLegacyMethod(UMatrixStack.kt:357)
+	at knot//gg.essential.universal.UScreen.onDrawScreenCompat(UScreen.kt:402)
+	at knot//gg.essential.universal.UScreen.access$onDrawScreenCompat(UScreen.kt:34)
+	at knot//gg.essential.universal.UScreen$render$1.invoke(UScreen.kt:121)
+	at knot//gg.essential.universal.UScreen$render$1.invoke(UScreen.kt:119)
+	at knot//gg.essential.universal.AdvancedDrawContext.drawImmediate(AdvancedDrawContext.kt:91)
+	at knot//gg.essential.universal.UScreen.method_25394(UScreen.kt:119)
+	at knot//net.minecraft.class_437.method_47413(class_437.java:119)
+	at knot//net.minecraft.class_757.mixinextras$bridge$method_47413$96(class_757.java)
+	at knot//net.minecraft.class_757.wrapOperation$bbg000$fabric-screen-api-v1$onRenderScreen(class_757.java:2486)
+	at knot//net.minecraft.class_757.method_3192(class_757.java:537)
+	at knot//net.minecraft.class_310.method_1523(class_310.java:1393)
+	at knot//net.minecraft.class_310.method_1514(class_310.java:966)
+	at knot//net.minecraft.client.main.Main.main(Main.java:250)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115)
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129)
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70)
+[01:45:38] [Render thread/ERROR]: Failed to layout markdown
+java.lang.ArrayIndexOutOfBoundsException: Index -2 out of bounds for length 24
+	at java.base/java.util.concurrent.CopyOnWriteArrayList.elementAt(CopyOnWriteArrayList.java:390)
+	at java.base/java.util.concurrent.CopyOnWriteArrayList.get(CopyOnWriteArrayList.java:403)
+	at knot//gg.essential.elementa.utils.ObservableList.get(ObservableList.kt)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:59)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:58)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.UIComponent.getBottom(UIComponent.kt:464)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getLowestPoint(SiblingConstraint.kt:65)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:60)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.SiblingConstraint.getYPositionImpl(SiblingConstraint.kt:58)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getYPositionImpl(PixelConstraint.kt:86)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getYPositionImpl(PixelConstraint.kt:86)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.elementa.constraints.PixelConstraint.getYPositionImpl(PixelConstraint.kt:86)
+	at knot//gg.essential.elementa.constraints.YConstraint.getYPosition(Constraint.kt:91)
+	at knot//gg.essential.elementa.UIConstraints.getY(UIConstraints.kt:63)
+	at knot//gg.essential.elementa.UIComponent.getTop(UIComponent.kt:460)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.layout(EssentialMarkdown.kt:155)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown.update(EssentialMarkdown.kt:190)
+	at knot//gg.essential.gui.elementa.essentialmarkdown.EssentialMarkdown._init_$lambda$7(EssentialMarkdown.kt:183)
+	at knot//gg.essential.elementa.components.Window.doDraw(Window.kt:116)
+	at knot//gg.essential.elementa.components.Window.draw(Window.kt:72)
+	at knot//gg.essential.elementa.WindowScreen.onDrawScreen(WindowScreen.kt:60)
+	at knot//gg.essential.gui.InternalEssentialGUI.onDrawScreen(InternalEssentialGUI.kt:71)
+	at knot//gg.essential.universal.UScreen.onDrawScreen(UScreen.kt:398)
+	at knot//gg.essential.universal.UScreen$onDrawScreenCompat$1.invoke(UScreen.kt:404)
+	at knot//gg.essential.universal.UScreen$onDrawScreenCompat$1.invoke(UScreen.kt:402)
+	at knot//gg.essential.universal.UMatrixStack$Compat.runLegacyMethod(UMatrixStack.kt:357)
+	at knot//gg.essential.universal.UScreen.onDrawScreenCompat(UScreen.kt:402)
+	at knot//gg.essential.universal.UScreen.access$onDrawScreenCompat(UScreen.kt:34)
+	at knot//gg.essential.universal.UScreen$render$1.invoke(UScreen.kt:121)
+	at knot//gg.essential.universal.UScreen$render$1.invoke(UScreen.kt:119)
+	at knot//gg.essential.universal.AdvancedDrawContext.drawImmediate(AdvancedDrawContext.kt:91)
+	at knot//gg.essential.universal.UScreen.method_25394(UScreen.kt:119)
+	at knot//net.minecraft.class_437.method_47413(class_437.java:119)
+	at knot//net.minecraft.class_757.mixinextras$bridge$method_47413$96(class_757.java)
+	at knot//net.minecraft.class_757.wrapOperation$bbg000$fabric-screen-api-v1$onRenderScreen(class_757.java:2486)
+	at knot//net.minecraft.class_757.method_3192(class_757.java:537)
+	at knot//net.minecraft.class_310.method_1523(class_310.java:1393)
+	at knot//net.minecraft.class_310.method_1514(class_310.java:966)
+	at knot//net.minecraft.client.main.Main.main(Main.java:250)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at org.prismlauncher.launcher.impl.StandardLauncher.launch(StandardLauncher.java:115)
+	at org.prismlauncher.EntryPoint.listen(EntryPoint.java:129)
+	at org.prismlauncher.EntryPoint.main(EntryPoint.java:70)
+[01:46:19] [Render thread/INFO]: Stopping [2] Placement Manager Daemon threads
+[01:46:19] [Render thread/INFO]: Stopping [0] Placement Manager Daemon threads
+[01:46:20] [Render thread/INFO]: Stopping!
+[01:46:20] [Render thread/INFO]: Stopping JEI
+[01:46:20] [Render thread/INFO]: Stopping JEI
+[01:46:20] [Render thread/INFO]: Sending Runtime Unavailable...
+[01:46:20] [Render thread/INFO]: Stopping JEI GUI
+[01:46:20] [Render thread/INFO]: Sending Runtime Unavailable took 609.5 microseconds

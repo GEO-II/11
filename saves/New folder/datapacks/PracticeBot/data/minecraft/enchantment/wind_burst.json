@@ -1,0 +1,67 @@
+{
+  "description": {
+    "translate": "enchantment.minecraft.wind_burst"
+  },
+  "supported_items": "#minecraft:enchantable/mace",
+  "weight": 2,
+  "max_level": 3,
+  "min_cost": {
+    "base": 15,
+    "per_level_above_first": 9
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 9
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "attacker",
+        "effect": {
+          "type": "minecraft:explode",
+          "radius": 3.5,
+          "block_interaction": "none",
+          "small_particle": {
+            "type": "minecraft:gust"
+          },
+          "large_particle": {
+            "type": "minecraft:gust"
+          },
+          "sound": "minecraft:entity.wind_charge.wind_burst",
+          "knockback_multiplier": {
+            "type": "minecraft:lookup",
+            "values": [
+              1.2,
+              1.75,
+              2.2
+            ],
+            "fallback": {
+              "type": "minecraft:linear",
+              "base": 1.5,
+              "per_level_above_first": 0.35
+            }
+          }
+        },
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "direct_attacker",
+          "predicate": {
+            "movement": {
+              "fall_distance": {
+                "min": 1.5
+              }
+            },
+            "flags": {
+              "is_flying": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

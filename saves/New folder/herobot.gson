@@ -1,0 +1,9 @@
+{
+  "shieldStunning": true,
+  "editablePlayerNbt": true,
+  "explosionNoFire": true,
+  "windChargeNoTrigger": true,
+  "shulkerBoxAlwaysDrops": true,
+  "rainThroughMovingPiston": true,
+  "disableExperimentalScreen": true
+}

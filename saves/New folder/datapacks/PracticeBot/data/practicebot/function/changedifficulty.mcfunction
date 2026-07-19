@@ -1,0 +1,6 @@
+execute if score TheobaldTheBot difficulty matches 0 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"NPC", "color":"blue"}]
+execute if score TheobaldTheBot difficulty matches 1 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"EASY", "color":"green"}]
+execute if score TheobaldTheBot difficulty matches 2 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"MEDIUM", "color":"gold"}]
+execute if score TheobaldTheBot difficulty matches 3 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"HARD", "color":"red"}]
+execute if score TheobaldTheBot difficulty matches 4 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"TIER 1", "color":"light_purple"}]
+execute if score TheobaldTheBot difficulty matches 5 run title @a actionbar [{"text":"DIFFICULTY CHANGED TO ","color":"yellow"},{"text":"HACKER", "color":"dark_red"}]

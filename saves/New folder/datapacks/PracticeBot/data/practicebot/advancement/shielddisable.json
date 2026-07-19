@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "blocked": true,
+          "source_entity": {}
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "practicebot:shielddisable"
+  }
+}
